@@ -3,6 +3,44 @@ entries:
   redcap:
   - apiVersion: v2
     appVersion: 16.0.49
+    created: "2026-12-15T15:19:33.852766473Z"
+    dependencies:
+    - condition: mariadb.enabled
+      name: mariadb
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.8.0
+    - alias: audit
+      condition: audit.enabled
+      name: logstash
+      repository: https://charts.bitnami.com/bitnami
+      version: 7.0.4
+    description: A Helm chart to deploy REDCap on a Kubernetes cluster.
+    digest: fb99b4d479364d707c1ad2c8f61fdf627d7d6d63953128040fbe391493caea45
+    home: https://www.project-redcap.org/
+    icon: https://www.lib.washington.edu/dataservices/images/REDCaplogo.jpg
+    keywords:
+    - redcap
+    - eCRF
+    - research
+    - clinical
+    kubeVersion: '>= 1.24.0-0'
+    maintainers:
+    - email: quentin.gouhoury@aphp.fr
+      name: Quentin Gouhoury
+    - email: cedric.lajus@aphp.fr
+      name: Cédric Lajus
+    - email: kevin.zgrzendek@gmail.com
+      name: kzgrzendek
+      url: https://github.com/kzgrzendek
+    name: redcap
+    sources:
+    - https://github.com/aphp/redcap-helmchart
+    type: application
+    urls:
+    - https://github.com/aphp/redcap-helmchart/releases/download/redcap-1.6.1-dev-aff32fd/redcap-1.6.1-dev-aff32fd.tgz
+    version: 1.6.1-dev-aff32fd
+  - apiVersion: v2
+    appVersion: 16.0.49
     created: "2026-11-24T11:04:44.360833035Z"
     dependencies:
     - condition: mariadb.enabled
@@ -2687,4 +2725,4 @@ entries:
     urls:
     - https://github.com/aphp/redcap-helmchart/releases/download/redcap-1.4.0-dev/redcap-1.4.0-dev.tgz
     version: 1.4.0-dev
-generated: "2026-11-24T11:04:44.361047783Z"
+generated: "2026-12-15T15:19:33.853029983Z"
