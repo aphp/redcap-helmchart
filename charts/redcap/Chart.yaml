@@ -1,6 +1,6 @@
 apiVersion: v2
 name: redcap
-version: 1.6.0
+version: 1.6.1
 appVersion: 16.0.49
 kubeVersion: '>= 1.24.0-0'
 description: A Helm chart to deploy REDCap on a Kubernetes cluster.
@@ -24,6 +24,10 @@ dependencies:
     repository: https://charts.bitnami.com/bitnami
     version: 7.0.4
 maintainers:
+  - name : Quentin Gouhoury
+    email : quentin.gouhoury@aphp.fr
+  - name : Cédric Lajus
+    email : cedric.lajus@aphp.fr
   - name: kzgrzendek
     email: kevin.zgrzendek@gmail.com
     url: https://github.com/kzgrzendek
