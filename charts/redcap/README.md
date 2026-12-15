@@ -1,12 +1,19 @@
 # redcap
 
-![Version: 1.5.1](https://img.shields.io/badge/Version-1.5.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 15.0.27](https://img.shields.io/badge/AppVersion-15.0.27-informational?style=flat-square)
+![Version: 1.6.1](https://img.shields.io/badge/Version-1.6.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 16.0.49](https://img.shields.io/badge/AppVersion-16.0.49-informational?style=flat-square)
 
 A Helm chart to deploy REDCap on a Kubernetes cluster.
 
 **Homepage:** <https://www.project-redcap.org/>
 
-## Maintainers
+## Current Maintainers
+
+| Name | Email | Url |
+| ---- | ------ | --- |
+| Quentin GOUHOURY | <quentin.gouhoury@aphp.fr> | |
+| Cédric LAJUS | <cedric.lajus@aphp.fr> | |
+
+## Contributors
 
 | Name | Email | Url |
 | ---- | ------ | --- |
@@ -75,14 +82,14 @@ helm install redcap aphp-redcap/redcap -f ./examples/basic-install.yaml
 | redcap.install.image.repository | string | `"alpine/curl"` | Image repository for REDCap installation process. |
 | redcap.install.image.tag | string | `"8.12.1"` | Image tag for REDCap installation process. |
 | redcap.install.image.pullPolicy | string | `"Always"` | PullPolicy for REDCap installation process. |
-| redcap.install.version | string | `"15.0.27"` | Version of the REDCap package to install |
+| redcap.install.version | string | `"16.0.49"` | Version of the REDCap package to install |
 | redcap.install.communityAuth.username | string | `""` | Username of the REDCap Community user with whom the installation package is downloaded. Ignored if `existingSecret` is used. |
 | redcap.install.communityAuth.password | string | `""` | Password of the REDCap Community user with whom the installation package is downloaded. Ignored if `existingSecret` is used. |
 | redcap.install.communityAuth.existingSecret | string | `""` | Existing secret containing the credentials of the REDCap Community user with whom the installation package is downloaded. |
 | redcap.install.overrideInstallContainer | list | `[]` | Overrides the initContainers that downloads the REDCap application package. |
 | redcap.image.repository | string | `"ghcr.io/aphp/redcap-php-fpm"` | Image repository for REDCap PHP-FPM Image. |
 | redcap.image.pullPolicy | string | `"Always"` | PullPolicy for REDCap PHP-FPM Image. |
-| redcap.image.tag | string | `"1.2.1"` | Tag for REDCap PHP-FPM Image. |
+| redcap.image.tag | string | `"1.3.0"` | Tag for REDCap PHP-FPM Image. |
 | redcap.extraInitContainers | list | `[]` | Add additional init containers to the PHP-FPM container hosting the REDCap application. |
 | redcap.extraContainers | list | `[]` | Add additional containers to the PHP-FPM container hosting the REDCap application. |
 | redcap.extraVolumes | list | `[]` | Add additional volumes to the PHP-FPM container hosting the REDCap application. |
